@@ -1,5 +1,7 @@
 ADR 001: Choosing a Web Framework
+
 Date: 12/09/2024
+
 Status: Approved
 
 ## Context
