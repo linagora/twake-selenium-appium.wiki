@@ -76,6 +76,5 @@ We choose selenium because:
 We not choose playright and cypress because:
 - They can't controll native app, they can support Web Platform only.
 
-## Consequences
-- Positive: Faster learning curve for the team, easy integration with current stack.
-- Negative: The core of this framework will be more complicated than a normal framework that has been built with Selenium.
+## Negative Consequences
+- The core of this framework will be more complicated than a normal framework that has been built with Selenium.
