@@ -52,11 +52,13 @@ Status: Approved
 
 ### Selenium
 1. Pros:
-* Wide browser support: Works with Chrome, Firefox, Safari, Edge, and Internet Explorer.
-* Multi-language support: Supports various languages like Java, Python, C#, Ruby, and JavaScript.
-* Mature ecosystem: Large community with extensive resources, plugins, and integrations.
-* Cross-platform: Can be used on different operating systems and integrates with various CI/CD tools.
-* Distributed testing: Supports Selenium Grid for parallel and distributed testing.
+* Broad browser support: Selenium works with major browsers like Chrome, Firefox, Safari, and Edge, allowing cross-browser testing.
+* Tool integration: It integrates well with TestNG, JUnit, Cucumber, and Maven, creating a complete test framework.
+* Large community: Selenium has extensive documentation and a large support community.
+* Rich libraries: Offers robust libraries for interacting with web UI components.
+* Scalability: Easily extendable for complex testing like performance (JMeter), API (RestAssured), and mobile (Appium).
+* Flexibility: Supports various test levels (UI, integration, unit) and integrates smoothly with CI/CD pipelines.
+* Remote control: Selenium Grid allows remote browser control and parallel testing across environments.
 
 2. Cons:
 * Complex setup: Requires more configuration and setup compared to Cypress or Playwright.
@@ -67,16 +69,9 @@ Status: Approved
 
 ## Decision
 
-We choose selenium because it is the most powerful tool. If we only have a small product, Selenium may be too powerful to use, but we are big.
-1. **Broad browser support:** Selenium works with major browsers like Chrome, Firefox, Safari, and Edge, allowing cross-browser testing.
-1. **Tool integration:** It integrates well with TestNG, JUnit, Cucumber, and Maven, creating a complete test framework.
-1. **Large community:** Selenium has extensive documentation and a large support community.
-1. **Rich libraries:** Offers robust libraries for interacting with web UI components.
-1. **Scalability:** Easily extendable for complex testing like performance (JMeter), API (RestAssured), and mobile (Appium).
-1. **Flexibility:** Supports various test levels (UI, integration, unit) and integrates smoothly with CI/CD pipelines.
-1. **Remote control:** Selenium Grid allows remote browser control and parallel testing across environments.
-
-We need it in Java because our developers feel comfortable with it. The dev team and QA team will work together on this framework.
+We choose selenium because:
+- It is the most powerful tool. If we only have a small product, Selenium may be too powerful to use, but we are big.
+- We need it in Java because our developers feel comfortable with it. The dev team and QA team will work together on this framework.
 
 ## Consequences
 - Positive: Faster learning curve for the team, easy integration with current stack.
