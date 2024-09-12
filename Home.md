@@ -1,15 +1,15 @@
-# [ADR - Why?](https://github.com/linagora/twake-selenium-appium/wiki/ADR-%E2%80%90-Why%3F)
+## [ADR - Why?](https://github.com/linagora/twake-selenium-appium/wiki/ADR-%E2%80%90-Why%3F)
 
-# Getting Started
+## Getting Started
 - Installation
 - Configuration
 - Directory Stucture
 
-# Architecture Concepts
+## Architecture Concepts
 - Test Case Lifecycle
 - Driver Manager
 - Page Generator
 - Page object Model
 - Cucumber
 
-# (to be continue)
+## (to be continue)
