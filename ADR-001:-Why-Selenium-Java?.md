@@ -65,7 +65,6 @@ Status: Approved
 * Slower execution: Can be slower due to the need for WebDriver interactions and communication.
 * Flaky tests: More prone to flaky tests compared to Playwright and Cypress due to timing issues.
 * Limited real-time feedback: Doesn’t offer real-time test previews or time-travel debugging.
-* Requires additional libraries: Often needs additional tools or libraries for assertions, mocking, and reporting.
 
 ## Decision
 
