@@ -13,6 +13,7 @@ Status: Approved
 - We don't know how complex the eco will become in feature.
 
 ## Options
+
 ### Playwright
 1. Pros:
 * Cross-browser support: Runs on Chrome, Firefox, and WebKit (Safari) with a single API.
@@ -49,6 +50,20 @@ Status: Approved
 * Not ideal for legacy browsers: Lacks support for older browsers like Internet Explorer.
 * Limited to JavaScript: Focuses solely on JavaScript, so it's not suitable for projects using other languages.
 
+### Selenium
+1. Pros:
+* Wide browser support: Works with Chrome, Firefox, Safari, Edge, and Internet Explorer.
+* Multi-language support: Supports various languages like Java, Python, C#, Ruby, and JavaScript.
+* Mature ecosystem: Large community with extensive resources, plugins, and integrations.
+* Cross-platform: Can be used on different operating systems and integrates with various CI/CD tools.
+* Distributed testing: Supports Selenium Grid for parallel and distributed testing.
+
+2. Cons:
+* Complex setup: Requires more configuration and setup compared to Cypress or Playwright.
+* Slower execution: Can be slower due to the need for WebDriver interactions and communication.
+* Flaky tests: More prone to flaky tests compared to Playwright and Cypress due to timing issues.
+* Limited real-time feedback: Doesn’t offer real-time test previews or time-travel debugging.
+* Requires additional libraries: Often needs additional tools or libraries for assertions, mocking, and reporting.
 
 ## Decision
 
