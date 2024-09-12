@@ -1,12 +1,18 @@
+ADR 001: Why Selenium Java?
+
 Date: 2024-09-12
 
-## Status
+Status: Approved
 
-Accepted
 
 ## Context
+- We need to build framework to test all Linagora products.
 
-We need to build framework to test all Linagora products and the team behind this framework is about 2 or 3 SDET.
+## Problem
+- The team behind this framework is about 2 or 3 SDET.
+- We don't know how complex the eco will become in feature.
+
+## Options
 
 ## Decision
 
@@ -22,4 +28,5 @@ We choose selenium because it is the most powerful tool. If we only have a small
 We need it in Java because our developers feel comfortable with it. The dev team and QA team will work together on this framework.
 
 ## Consequences
-The core of this framework will be more complicated than a normal framework that has been built with Selenium.
+- Positive: Faster learning curve for the team, easy integration with current stack.
+- Negative: The core of this framework will be more complicated than a normal framework that has been built with Selenium.
