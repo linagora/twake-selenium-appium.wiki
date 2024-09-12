@@ -1,5 +1,7 @@
 # Welcome to the Twake Selenium Appium wiki!
 
+## Why we need this framework?
+
 ## Getting Started
 - Installation
 - Configuration
@@ -11,3 +13,5 @@
 - Page Generator
 - Page object Model
 - Cucumber
+
+## (to be continue)
