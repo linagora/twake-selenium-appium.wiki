@@ -13,6 +13,24 @@ Status: Approved
 - We don't know how complex the eco will become in feature.
 
 ## Options
+### Playwright
+1. Pros:
+* Cross-browser support: Runs on Chrome, Firefox, and WebKit (Safari) with a single API.
+* Multi-language support: Includes JavaScript, Python, C#, and Java.
+* Auto-waiting mechanism: Reduces flaky tests by waiting for elements to be ready.
+* Browser context isolation: Allows parallel test execution without interference.
+* Headless and headful execution: Suitable for both speed and debugging.
+* Network mocking and interception: Easy to simulate network conditions and application behavior.
+* Device emulation: Supports mobile device emulation and responsive design testing.
+* Detailed tracing and debugging: Provides video, screenshots, and trace files for troubleshooting.
+
+2. Cons:
+* Smaller community and ecosystem: Fewer tutorials and third-party tools compared to Selenium or Cypress.
+* Resource-intensive: Running multiple browser contexts or tests can consume significant resources.
+* Limited real-device support: Only emulates mobile devices, no support for actual devices.
+* Challenging integration with Selenium Grid: Requires additional setup for distributed testing.
+* Limited support for older browsers: Not ideal for testing on outdated browsers like Internet Explorer.
+
 
 ## Decision
 
