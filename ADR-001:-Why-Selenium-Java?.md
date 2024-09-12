@@ -73,6 +73,9 @@ We choose selenium because:
 - It is the most powerful tool. If we only have a small product, Selenium may be too powerful to use, but we are big.
 - We need it in Java because our developers feel comfortable with it. The dev team and QA team will work together on this framework.
 
+We not choose playright and cypress because:
+- They can't controll native app, they can support Web Platform only.
+
 ## Consequences
 - Positive: Faster learning curve for the team, easy integration with current stack.
 - Negative: The core of this framework will be more complicated than a normal framework that has been built with Selenium.
