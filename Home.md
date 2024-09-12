@@ -1,4 +1,4 @@
-# Why we need this framework? (ADR)
+# [ADR - Why?](https://github.com/linagora/twake-selenium-appium/wiki/ADR-%E2%80%90-Why%3F)
 
 # Getting Started
 - Installation
