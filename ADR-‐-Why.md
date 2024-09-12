@@ -1,2 +1,2 @@
-[ADR 000: Sample](https://github.com/linagora/twake-selenium-appium/wiki/ADR-001-%E2%80%90-Sample)
-[ADR 001: Why Selenium Java?](https://github.com/linagora/twake-selenium-appium/wiki/ADR-%E2%80%90-Why-Selenium-Java%3F)
+- [ADR 000: Sample](https://github.com/linagora/twake-selenium-appium/wiki/ADR-001-%E2%80%90-Sample)
+- [ADR 001: Why Selenium Java?](https://github.com/linagora/twake-selenium-appium/wiki/ADR-%E2%80%90-Why-Selenium-Java%3F)
