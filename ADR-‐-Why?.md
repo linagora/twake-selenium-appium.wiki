@@ -1,1 +1,1 @@
-TMD
+1. [Why Selenium Java?](https://github.com/linagora/twake-selenium-appium/wiki/ADR-%E2%80%90-Why-Selenium-Java%3F)
