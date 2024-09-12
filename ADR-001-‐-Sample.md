@@ -15,11 +15,11 @@ Our application requires a reliable, flexible web framework that supports RESTfu
   - Pros: Rapid development, robust ecosystem, excellent for building APIs.
   - Cons: Heavier framework, steep learning curve for some team members.
 
-1. Express.js
+2. Express.js
  - Pros: Lightweight, simple, widely adopted for building APIs.
  - Cons: Requires more configuration for larger projects, less opinionated.
 
-1. Ruby on Rails
+3. Ruby on Rails
  - Pros: Fast prototyping, strong community.
  - Cons: Not as scalable as other options, smaller talent pool.
 
@@ -27,5 +27,5 @@ Our application requires a reliable, flexible web framework that supports RESTfu
 We choose Express.js due to its simplicity, lightweight nature, and wide adoption in our existing JavaScript ecosystem.
 
 ## Consequences
-Positive: Faster learning curve for the team, easy integration with current stack.
-Negative: May require additional tools and configuration for larger-scale projects.
+- Positive: Faster learning curve for the team, easy integration with current stack.
+- Negative: May require additional tools and configuration for larger-scale projects.
