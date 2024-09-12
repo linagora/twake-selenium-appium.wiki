@@ -32,6 +32,24 @@ Status: Approved
 * Limited support for older browsers: Not ideal for testing on outdated browsers like Internet Explorer.
 
 
+### Cypress
+1. Pros:
+* Easy setup and use: Cypress is straightforward to install and configure, with a user-friendly API.
+* Real-time browser preview: Provides a real-time view of test execution, which helps in debugging.
+* Automatic waiting: Handles asynchronous operations and waits for elements automatically, reducing flaky tests.
+* Built-in assertion library: Includes built-in assertions, reducing the need for additional libraries.
+* Time-travel debugging: Allows you to inspect the state of your application at each step of the test.
+* Network stubbing: Easily mock and intercept network requests for more controlled testing environments.
+* Comprehensive documentation: Offers extensive documentation and examples to help with testing setup and best practices.
+
+2. Cons:
+* Limited browser support: Primarily supports Chrome and Chromium-based browsers, with limited support for Firefox and no support for Safari.
+* No support for multiple tabs or windows: Cannot handle tests that require interaction across multiple tabs or browser windows.
+* Resource-intensive: Can consume significant system resources, especially with a large number of tests or complex scenarios.
+* Not ideal for legacy browsers: Lacks support for older browsers like Internet Explorer.
+* Limited to JavaScript: Focuses solely on JavaScript, so it's not suitable for projects using other languages.
+
+
 ## Decision
 
 We choose selenium because it is the most powerful tool. If we only have a small product, Selenium may be too powerful to use, but we are big.
