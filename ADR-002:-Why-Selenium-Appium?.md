@@ -11,7 +11,7 @@ We need to find way to control Natice App build by Flutter.
 Flutter dont give developers full control of UI Element, so it's not easy to locate elements from E2E testing.
 
 ## Options
-1. Espresso
+### 1. Espresso
 
 Pros:
 * Deep Android * integration: Officially supported by Google, ensuring compatibility and stability for Android apps.
@@ -27,7 +27,7 @@ Cons:
 * Limited WebView support: Difficult to test apps that heavily rely on WebView.
 * Setup can be tricky: Initial configuration may be complex for beginners.
 
-2. Robot 
+### 2. Robot 
 
 Pros:
 * Versatile: Can test web, desktop, mobile apps, and APIs with various libraries (e.g., Appium for mobile).
@@ -41,7 +41,7 @@ Cons:
 * Not optimized for mobile: Requires additional libraries (like Appium) to test mobile apps, adding complexity.
 * Slower execution: Due to its high-level nature, tests may run slower compared to native frameworks.
 
-3. Appium
+### 3. Appium
 
 
 ## Decision
