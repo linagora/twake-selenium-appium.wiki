@@ -26,6 +26,5 @@ Our application requires a reliable, flexible web framework that supports RESTfu
 ## Decision
 We choose Express.js due to its simplicity, lightweight nature, and wide adoption in our existing JavaScript ecosystem.
 
-## Consequences
-- Positive: Faster learning curve for the team, easy integration with current stack.
-- Negative: May require additional tools and configuration for larger-scale projects.
+## Negative Consequences
+- May require additional tools and configuration for larger-scale projects.
