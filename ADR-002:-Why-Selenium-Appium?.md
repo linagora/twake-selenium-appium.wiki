@@ -29,6 +29,17 @@ Cons:
 
 2. Robot 
 
+Pros:
+* Versatile: Can test web, desktop, mobile apps, and APIs with various libraries (e.g., Appium for mobile).
+* Keyword-driven: Easy to write and understand test cases using keyword-based syntax.
+* Cross-platform: Works across multiple platforms and environments.
+* Extensible: Can be extended with custom libraries in Python or Java.
+* Good reporting: Provides detailed reports and logs for test execution.
+
+Cons:
+* Steeper learning curve: The keyword-driven approach may require time to get used to.
+* Not optimized for mobile: Requires additional libraries (like Appium) to test mobile apps, adding complexity.
+* Slower execution: Due to its high-level nature, tests may run slower compared to native frameworks.
 
 3. Appium
 
