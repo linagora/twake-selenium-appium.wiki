@@ -24,6 +24,10 @@ Scalability | Suitable for large projects with multiple stakeholders | Suitable 
 Collaboration | Better for cross-functional teams | Better for technical teams
 
 ## Decision
+We choose Cucumber because:
+- QA not a big team and we have many products to test, so we have to invoke as many people as possible, not just developers.
 
+We still choose Method Test Case:
+- But this is a second choose when we talk about writing test cases.
 
 ## Consequences
