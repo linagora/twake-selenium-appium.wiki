@@ -25,9 +25,10 @@ Collaboration | Better for cross-functional teams | Better for technical teams
 
 ## Decision
 We choose Cucumber because:
-- QA not a big team and we have many products to test, so we have to invoke as many people as possible, not just developers.
+- QA is not a big team, and we have many products to test, so we have to invoke as many people as possible, not just developers.
 
 We still choose Method Test Case:
-- But this is a second choose when we talk about writing test cases.
+- But this is a second choice when we talk about writing test cases.
 
-## Consequences
+## Negative Consequences
+- Build framework with Cucumber require high level of SDET.
