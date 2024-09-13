@@ -58,10 +58,10 @@ Cons:
 
 
 ## Decision
-We choose Appium:
+We choose Appium because:
 - Because it has [Flutter Integration Driver](https://github.com/AppiumTestDistribution/appium-flutter-integration-driver), with this we can do cross platform scenarios from web to moblie.
 
-We did not choose Espresso and Robot.
+We did not choose Espresso and Robot because:
 - Not just because of their cons but also because they can't work with Selenium.
 
 
