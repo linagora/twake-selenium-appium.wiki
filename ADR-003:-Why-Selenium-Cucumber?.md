@@ -6,7 +6,7 @@ Status: Approved
 
 ## Context
 - Build a framework and use it are 2 separate topics.
-- The question is, How easy is it to write a test case?
+- The question is, how easy is it to write a test case?
 
 ## Problem
 - The people who write test cases don't have to understand how the framework has been built; they just need to know how to write and run them.
