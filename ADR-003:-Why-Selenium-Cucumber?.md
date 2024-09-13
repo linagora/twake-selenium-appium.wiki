@@ -13,12 +13,15 @@ Status: Approved
 - People like Manual Tester and PO can write test cases with less training; there is no need to learn how to code.
 
 ## Options
-1. Method Test Case
 
-
-2. Cucumber BDD
-
-
+Criteria | Cucumber (BDD) | Method Test Case (TestNG/JUnit)
+-- | -- | --
+Writing Style | Natural language (Gherkin) | Code written directly in methods
+Readability | Easy to read for non-technical stakeholders | Suitable mainly for developers
+Maintenance | Easier to maintain due to clear separation | Can be harder to maintain as test cases grow
+Performance | May be slower due to translation between Gherkin and step definitions | Faster as there is no overhead
+Scalability | Suitable for large projects with multiple stakeholders | Suitable for small projects
+Collaboration | Better for cross-functional teams | Better for technical teams
 
 ## Decision
 
