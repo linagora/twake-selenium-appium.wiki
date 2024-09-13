@@ -12,15 +12,17 @@ Flutter dont give developers full control of UI Element, so it's not easy to loc
 
 ## Options
 1. Espresso
+
 Pros:
-Deep Android * integration: Officially supported by Google, ensuring compatibility and stability for Android apps.
+* Deep Android * integration: Officially supported by Google, ensuring compatibility and stability for Android apps.
 * Fast performance: Runs tests efficiently as it operates directly in the app’s instrumentation.
 * Simple API: Easy to use and read for writing UI tests.
 * Automatic synchronization: Handles waiting for UI elements automatically.
 * Supports various UI tests: Can test complex interactions, including RecyclerView.
 * Strong community support: Well-documented with a large user base.
+
 Cons:
-Android-only: Does * not support iOS or other platforms.
+* Android-only: Does * not support iOS or other platforms.
 * Challenging for complex apps: May struggle with highly dynamic or complex screens.
 * Limited WebView support: Difficult to test apps that heavily rely on WebView.
 * Setup can be tricky: Initial configuration may be complex for beginners.
