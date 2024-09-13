@@ -56,13 +56,14 @@ Cons:
 * Limited to functional testing: Not ideal for non-functional testing, such as performance or load testing.
 * Less stable on iOS: May experience occasional issues or instability with iOS testing compared to Android.
 
-
 ## Decision
 We choose Appium because:
 - Because it has [Flutter Integration Driver](https://github.com/AppiumTestDistribution/appium-flutter-integration-driver), with this we can do cross platform scenarios from web to moblie.
 
 We did not choose Espresso and Robot because:
-- Not just because of their cons but also because they can't work with Selenium.
+- Some of their cons: not support iOS, community smaller compared with Appium.
+- They also can't work with Selenium.
 
-
-## Consequences
+## Negative Consequences
+- The Flutter Integration Driver is quite new, but its maintainers are very active.
+- It require a build for testing only.
