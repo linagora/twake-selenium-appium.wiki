@@ -43,6 +43,19 @@ Cons:
 
 ### 3. Appium
 
+Pros:
+* Cross-platform: Supports both Android and iOS, allowing testing for multiple platforms with one framework.
+* Language flexibility: Supports various programming languages (Java, Python, JavaScript, C#).
+* Open-source: Free and widely supported by a large community.
+* No app modification: Does not require modifying the app code to run tests.
+* Supports real devices and emulators: Can test on both actual devices and virtual environments.
+
+Cons:
+* Slower execution: Appium tests can be slower, especially on real devices.
+* Complex setup: Initial configuration can be tricky, especially for cross-platform projects.
+* Limited to functional testing: Not ideal for non-functional testing, such as performance or load testing.
+* Less stable on iOS: May experience occasional issues or instability with iOS testing compared to Android.
+
 
 ## Decision
 
