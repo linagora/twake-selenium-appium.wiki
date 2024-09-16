@@ -47,10 +47,11 @@ Disadvantages compared to Testcontainers:
 * Less flexibility: Does not offer the dynamic, on-the-fly container management that Testcontainers provides.
 
 ## Decision
-- We didn't choose Testcontainers because refresh environment for each test run will increase flaky tests.
 - Testcontainers doesn't support rollback test data; we have to write a script for that.
+- Testcontainers has one advantage: it manages Docker containers within the test code, which the QA team will not use because it slows down the test run.
+- Testcontainers make the framework more complicated but don't bring enough benefit to the team.
 - So, we chose Separate Test Environment auto-deployed by using Docker Compose.
-- If necessary, we can use Docker compose to use the created Docker images in local environments.
+- If necessary, we can run Docker Compose to use the created Docker images in local environments.
 - Separate Test Environment can be use for local and CI/CD test run.
 - About isolates test data for each run; the pre-condition of E2E testing will handle that.
 
