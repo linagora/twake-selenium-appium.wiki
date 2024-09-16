@@ -13,8 +13,26 @@ New QA member doesn't think it's a good idea.
 ## Options
 
 ### Testcontainers for Java
+Advantages of Testcontainers:
+* Easy integration with tests: Automatically manages Docker containers within the test code.
+* Isolated environments: Ensures a fresh environment for each test run.
+* Efficient resource usage: Containers start and stop as needed, saving resources.
+* Good CI/CD integration: Works well in automated pipelines for reliable tests.
+
+Disadvantages of Testcontainers:
+* Complex setup for large systems: Managing multiple services can be cumbersome.
+* Slower startup for multiple containers: Initializing many services can take time.
+* Requires programming knowledge: Not as user-friendly for non-developers.
 
 ### Docker Compose
+Docker Compose Advantages over Testcontainers:
+* Simple configuration: Easy to set up and manage multiple services using a single YAML file.
+* User-friendly: Accessible to both developers and non-developers through a straightforward configuration file.
+* Good for integration tests: Ideal for complex scenarios requiring multiple interdependent services.
+Docker Compose Disadvantages compared to Testcontainers:
+* Manual management: Containers need to be started and stopped manually or through additional scripts.
+* Slower startup: May take longer to initialize all services at once.
+* Less integration with test code: Does not provide automatic management of container lifecycle within test code.
 
 ### Testing Env
 
