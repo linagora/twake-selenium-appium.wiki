@@ -24,7 +24,7 @@ Disadvantages of Testcontainers:
 * Slower startup for multiple containers: Initializing many services can take time.
 * Requires programming knowledge: Not as user-friendly for non-developers.
 
-### Docker Compose
+### Local Docker Compose
 Docker Compose Advantages over Testcontainers:
 * Simple configuration: Easy to set up and manage multiple services using a single YAML file.
 * User-friendly: Accessible to both developers and non-developers through a straightforward configuration file.
