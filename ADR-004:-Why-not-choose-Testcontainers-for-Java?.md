@@ -36,6 +36,15 @@ Docker Compose Disadvantages compared to Testcontainers:
 * Less integration with test code: Does not provide automatic management of container lifecycle within test code.
 
 ### Testing Env
+Advantages of a Separate Test Environment for Selenium:
+* Dedicated resources: Isolates testing environment from development and production, reducing interference.
+* Consistent environment: Ensures tests run in a stable and controlled setup, minimizing external factors.
+* Easier debugging: Dedicated environment can simplify troubleshooting and reproducing issues.
+
+Disadvantages compared to Testcontainers:
+* Resource overhead: Requires maintaining and managing a separate environment, which can be resource-intensive.
+* Manual setup: Initial setup and configuration of the environment can be complex and time-consuming.
+* Less flexibility: Does not offer the dynamic, on-the-fly container management that Testcontainers provides.
 
 ## Decision
 
