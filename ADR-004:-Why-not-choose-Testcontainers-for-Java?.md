@@ -53,3 +53,4 @@ Disadvantages compared to Testcontainers:
 - If necessary, we can use Docker compose to use the created Docker images in local environments.
 
 ## Negative Consequences
+- None
