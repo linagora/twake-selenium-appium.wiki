@@ -51,6 +51,8 @@ Disadvantages compared to Testcontainers:
 - Testcontainers doesn't support rollback test data; we have to write a script for that.
 - So, we chose Separate Test Environment auto-deployed by using Docker Compose.
 - If necessary, we can use Docker compose to use the created Docker images in local environments.
+- Separate Test Environment can be use for local and CI/CD test run.
+- About isolates test data for each run; the pre-condition of E2E testing will handle that.
 
 ## Negative Consequences
 - None
