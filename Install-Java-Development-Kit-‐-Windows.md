@@ -13,5 +13,5 @@
 1. Run the installer: Once the download is complete, double-click the .msi file to start the installation process.
 
 2. Follow the installation instructions:
-- Choose the installation folder (you can keep the default folder or change it).
-- Click Next and complete the installation process.
+  - Choose the installation folder (you can keep the default folder or change it).
+  - Click Next and complete the installation process.
