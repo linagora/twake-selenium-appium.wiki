@@ -42,11 +42,14 @@ If VS Code opens the current directory in the editor, the installation was succe
 * Java:
 ![image](https://github.com/user-attachments/assets/39ef639c-8724-462e-9112-3b2b02c840df)
 
-* Maven
+* Maven:
 ![image](https://github.com/user-attachments/assets/6556884a-6fb3-4d17-b7f1-8b5ac25c865a)
 
 * Cucumber:
 ![image](https://github.com/user-attachments/assets/c4703e13-f097-4aeb-9075-d720ac67bbea)
+
+* Test Runner:
+![image](https://github.com/user-attachments/assets/8e3d3cf2-6c4e-4893-9638-c373029a3e20)
 
 
 ***
