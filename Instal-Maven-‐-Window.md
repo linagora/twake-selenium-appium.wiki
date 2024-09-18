@@ -43,9 +43,7 @@ To run Maven from the command line, you need to set up the MAVEN_HOME environmen
 
 3. Check the output:
 * If Maven is installed correctly, you should see output displaying the Maven version, the Java version, and other relevant system information. Example:
-> Apache Maven 3.8.4
-> Maven home: C:\Program Files\Apache\Maven\apache-maven-3.8.4
-> Java version: 11.0.12, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-11.0.12
+
 
 ***
 You have now installed Apache Maven and configured it on your system. Enjoy building your Java projects!
