@@ -1,5 +1,5 @@
 ## Step 1: Download Apache Maven
-1.Visit the Apache Maven download page:
+1. Visit the Apache Maven download page:
 * Open your browser and go to the official Apache Maven download page: [Apache Maven Downloads](https://maven.apache.org/download.cgi).
 
 2. Download the Binary ZIP archive:
