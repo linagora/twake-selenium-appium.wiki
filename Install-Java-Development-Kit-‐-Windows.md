@@ -38,3 +38,6 @@ To ensure your Windows system recognizes the newly installed version of Java, yo
 ## Step 4: Verify the Installation
 1. Open Command Prompt: Press `Windows + R`, type `cmd`, and press Enter.
 2. Check the Java version: Run the following command to verify that Java has been installed correctly:
+  > java -version
+If everything was installed correctly, you will see the version of the newly installed Java. For example:
+![image](https://github.com/user-attachments/assets/4a7a5dc4-2524-4e80-9dc9-19f853f55e29)
