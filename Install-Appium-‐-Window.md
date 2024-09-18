@@ -14,6 +14,5 @@ Appium is installed using NPM (Node Package Manager), which comes bundled with N
 * Open Command Prompt by pressing Windows + R, typing cmd, and pressing Enter.
 * Run the following commands to verify that Node.js and NPM are installed successfully:
   > node -v
-  >
   > npm -v
 * These commands will return the installed versions of Node.js and NPM.
