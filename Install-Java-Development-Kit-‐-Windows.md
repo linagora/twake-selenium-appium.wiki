@@ -26,4 +26,12 @@ To ensure your Windows system recognizes the newly installed version of Java, yo
 * Under System variables, click New....
 * Set the variable name to JAVA_HOME.
 * For the variable value, enter the path to the JDK installation directory. For example:
-> C:\Program Files\Java\jdk-17.0.1
+`C:\Program Files\Java\jdk-17.0.1`
+* Click **OK** to save.
+
+3. Add Java to the PATH:
+* In the System variables section, locate the Path variable, then select it and click Edit.
+* Click New and add the following line at the end:
+`%JAVA_HOME%\bin`
+* Click **OK** to save.
+
