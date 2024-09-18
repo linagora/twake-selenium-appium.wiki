@@ -3,5 +3,7 @@
 - For MacOS
 
 ### Maven
+- [For Window](https://github.com/linagora/twake-selenium-appium/wiki/Instal-Maven-%E2%80%90-Window)
+- For MacOS
 
 ### Visual Studio Code
