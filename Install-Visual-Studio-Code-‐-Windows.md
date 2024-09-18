@@ -17,7 +17,7 @@
 
 4. Select additional tasks:
 * The next screen allows you to select additional options. It's recommended to enable the following:
-* * Add "Open with Code" action to Windows Explorer file context menu: Allows you to open files in VS Code directly from the right-click menu in Windows Explorer.
+  * Add "Open with Code" action to Windows Explorer file context menu: Allows you to open files in VS Code directly from the right-click menu in Windows Explorer.
   * Add "Open with Code" action to Windows Explorer directory context menu: Lets you open entire folders with VS Code from the right-click menu.
   * Register Code as an editor for supported file types: Makes VS Code the default editor for certain file types.
   * Add to PATH (available after restart): Ensures that you can use VS Code from the command line. This is especially useful for developers.
