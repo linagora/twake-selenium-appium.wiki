@@ -2,6 +2,6 @@
 - [For Window](https://github.com/linagora/twake-selenium-appium/wiki/Install-Java-Development-Kit-%E2%80%90-Windows)
 - For MacOS
 
-### Visual Studio Code
-
 ### Maven
+
+### Visual Studio Code
