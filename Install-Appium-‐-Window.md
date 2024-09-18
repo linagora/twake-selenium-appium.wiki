@@ -1,0 +1,19 @@
+### Step 1: Install Node.js and NPM
+Appium is installed using NPM (Node Package Manager), which comes bundled with Node.js. First, you need to install Node.js if you haven't done so.
+
+1. Download Node.js:
+* Visit the official Node.js website: [Node.js Download Page](https://nodejs.org/).
+* Download the LTS (Long Term Support) version for Windows.
+
+2. Install Node.js:
+* Run the installer you downloaded.
+* Follow the on-screen instructions, and make sure to select the option to Add to PATH (this ensures that Node.js and NPM will be globally available from the command line).
+* After installation, restart your computer if required.
+
+3. Verify Node.js and NPM installation:
+* Open Command Prompt by pressing Windows + R, typing cmd, and pressing Enter.
+* Run the following commands to verify that Node.js and NPM are installed successfully:
+  > node -v
+  >
+  > npm -v
+* These commands will return the installed versions of Node.js and NPM.
