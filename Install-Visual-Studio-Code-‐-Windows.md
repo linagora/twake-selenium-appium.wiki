@@ -39,3 +39,5 @@ If VS Code opens the current directory in the editor, the installation was succe
 ### Step 4: Install recommended extensions
 * You can install extensions from the Extensions Marketplace. To do this, click on the Extensions icon on the left sidebar (or press `Ctrl + Shift + X`).
 
+***
+Visual Studio Code is now installed and ready to use on your Windows system. Happy coding!
