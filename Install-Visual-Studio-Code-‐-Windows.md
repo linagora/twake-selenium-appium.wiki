@@ -39,6 +39,12 @@ If VS Code opens the current directory in the editor, the installation was succe
 ### Step 4: Install recommended extensions
 * You can install extensions from the Extensions Marketplace. To do this, click on the Extensions icon on the left sidebar (or press `Ctrl + Shift + X`).
 
+* Java:
+![image](https://github.com/user-attachments/assets/39ef639c-8724-462e-9112-3b2b02c840df)
+
+* Maven
+![image](https://github.com/user-attachments/assets/6556884a-6fb3-4d17-b7f1-8b5ac25c865a)
+
 * Cucumber:
 ![image](https://github.com/user-attachments/assets/c4703e13-f097-4aeb-9075-d720ac67bbea)
 
