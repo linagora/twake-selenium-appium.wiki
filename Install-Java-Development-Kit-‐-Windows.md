@@ -41,3 +41,7 @@ To ensure your Windows system recognizes the newly installed version of Java, yo
   > java -version
 If everything was installed correctly, you will see the version of the newly installed Java. For example:
 ![image](https://github.com/user-attachments/assets/4a7a5dc4-2524-4e80-9dc9-19f853f55e29)
+
+
+***
+After completing these steps, the latest version of Java will be installed and correctly configured on your Windows system. You can now start developing or running Java applications without any issues.
