@@ -39,5 +39,9 @@ If VS Code opens the current directory in the editor, the installation was succe
 ### Step 4: Install recommended extensions
 * You can install extensions from the Extensions Marketplace. To do this, click on the Extensions icon on the left sidebar (or press `Ctrl + Shift + X`).
 
+* Cucumber:
+![image](https://github.com/user-attachments/assets/c4703e13-f097-4aeb-9075-d720ac67bbea)
+
+
 ***
 Visual Studio Code is now installed and ready to use on your Windows system. Happy coding!
