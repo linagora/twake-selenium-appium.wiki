@@ -17,8 +17,8 @@
 
 4. Select additional tasks:
 * The next screen allows you to select additional options. It's recommended to enable the following:
-  * Add "Open with Code" action to Windows Explorer file context menu: Allows you to open files in VS Code directly from the right-click menu in Windows Explorer.
-  * Add "Open with Code" action to Windows Explorer directory context menu: Lets you open entire folders with VS Code from the right-click menu.
+  * Add `Open with Code` action to Windows Explorer file context menu: Allows you to open files in VS Code directly from the right-click menu in Windows Explorer.
+  * Add `Open with Code` action to Windows Explorer directory context menu: Lets you open entire folders with VS Code from the right-click menu.
   * Register Code as an editor for supported file types: Makes VS Code the default editor for certain file types.
   * Add to PATH (available after restart): Ensures that you can use VS Code from the command line. This is especially useful for developers.
 Once you've made your selections, click **Next**.
@@ -28,3 +28,14 @@ Once you've made your selections, click **Next**.
 
 6. Launch Visual Studio Code:
 * Once the installation is complete, check the box that says Launch Visual Studio Code, then click **Finish**. VS Code will open automatically.
+
+### Step 3: Verify Installation
+1. Open the command line:
+* To confirm that Visual Studio Code is correctly added to your system’s PATH, open Command Prompt or PowerShell.
+Run the command:
+  > code .
+If VS Code opens the current directory in the editor, the installation was successful.
+
+### Step 4: Install recommended extensions
+* You can install extensions from the Extensions Marketplace. To do this, click on the Extensions icon on the left sidebar (or press `Ctrl + Shift + X`).
+
