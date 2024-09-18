@@ -13,5 +13,20 @@
 1. Run the installer: Once the download is complete, double-click the .msi file to start the installation process.
 
 2. Follow the installation instructions:
-  - Choose the installation folder (you can keep the default folder or change it).
-  - Click Next and complete the installation process.
+* Choose the installation folder (you can keep the default folder or change it).
+* Click Next and complete the installation process.
+
+## Step 3: Set Up the JAVA_HOME Environment Variable
+To ensure your Windows system recognizes the newly installed version of Java, you need to configure the JAVA_HOME environment variable.
+
+1. Open the System Properties window:
+* Right-click on This PC on your desktop or in File Explorer, and select Properties.
+* Click on Advanced system settings on the left side.
+* In the System Properties window, click the Environment Variables... button.
+
+2. Add the JAVA_HOME variable:
+* Under System variables, click New....
+* Set the variable name to JAVA_HOME.
+* For the variable value, enter the path to the JDK installation directory. For example:
+* makefile
+> C:\Program Files\Java\jdk-17.0.1
