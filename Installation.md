@@ -11,7 +11,7 @@
 * For MacOS
 
 ### Appium
-* For Window
+* [For Window](https://github.com/linagora/twake-selenium-appium/wiki/Install-Appium-%E2%80%90-Window)
 * For MacOS
 
 ### Clone Project from Git
