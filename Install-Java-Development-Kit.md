@@ -1,3 +1,3 @@
-# How to Install the Latest Version of Java on Windows 11
+# How to Install Java
 
 
