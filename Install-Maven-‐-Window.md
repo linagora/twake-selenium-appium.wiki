@@ -43,6 +43,7 @@ To run Maven from the command line, you need to set up the MAVEN_HOME environmen
 
 3. Check the output:
 * If Maven is installed correctly, you should see output displaying the Maven version, the Java version, and other relevant system information. Example:
+![image](https://github.com/user-attachments/assets/3f24b746-8935-4d24-80cd-4fe3749a3b15)
 
 
 ***
