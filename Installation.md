@@ -7,7 +7,12 @@
 - For MacOS
 
 ### Visual Studio Code
+* For Window
+* For MacOS
 
 ### Appium
+* For Window
+* For MacOS
 
 ### Clone Project from Git
+
