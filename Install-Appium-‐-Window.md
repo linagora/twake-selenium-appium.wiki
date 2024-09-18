@@ -17,3 +17,18 @@ Appium is installed using NPM (Node Package Manager), which comes bundled with N
    ![image](https://github.com/user-attachments/assets/9ac7576a-1d6a-4139-b169-366c794cef10)
 
 * These commands will return the installed versions of Node.js and NPM.
+
+### Step 2: Install Appium via NPM
+Once Node.js is installed, you can install Appium using NPM.
+1. Open Command Prompt:
+* Press `Windows + R`, type `cmd`, and press Enter.
+
+2. Install Appium globally:
+* Run the following command to install Appium globally on your system:
+  > npm install -g appium
+* The -g flag ensures that Appium is installed globally and can be accessed from any directory.
+
+3. Verify Appium installation:
+* Once the installation is complete, verify that Appium is installed by running:
+  > appium -v
+* This will display the version of Appium installed.
