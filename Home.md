@@ -1,7 +1,7 @@
 ## [ADR - Why](https://github.com/linagora/twake-selenium-appium/wiki/ADR-%E2%80%90-Why)
 
 ## Getting Started
-- Installation
+- [Installation](https://github.com/linagora/twake-selenium-appium/wiki/Installation)
 - Configuration
 - Directory Stucture
 
