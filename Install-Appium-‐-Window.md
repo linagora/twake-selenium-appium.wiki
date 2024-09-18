@@ -32,3 +32,8 @@ Once Node.js is installed, you can install Appium using NPM.
 * Once the installation is complete, verify that Appium is installed by running:
   > appium -v
 * This will display the version of Appium installed.
+
+4. Install Driver:
+* Run the following command to install Flutter Integration Driver:
+  > appium driver install --source npm appium-flutter-integration-driver
+* You may need
