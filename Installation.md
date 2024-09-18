@@ -7,7 +7,7 @@
 - For MacOS
 
 ### Visual Studio Code
-* For Window
+* [For Window](https://github.com/linagora/twake-selenium-appium/wiki/Install-Visual-Studio-Code-%E2%80%90-Windows)
 * For MacOS
 
 ### Appium
