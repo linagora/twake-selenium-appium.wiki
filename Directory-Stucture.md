@@ -10,5 +10,6 @@ The resources folder in project contains various configuration files and directo
 * **env-configs.properties.default**: This file is a template or default version of env-configs.properties. It might contain default environment settings, which could be copied or referenced when setting up different environments.
 
 The resources folder is typically used to store non-code assets such as configuration files, test data, and other resources that your test framework may need during execution.
+
 ![image](https://github.com/user-attachments/assets/62c81924-e897-4d1b-b6a2-1eccb65fbbf6)
 
