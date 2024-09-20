@@ -3,9 +3,9 @@
 ## Getting Started
 - [Installation](https://github.com/linagora/twake-selenium-appium/wiki/Installation)
 - [Configuration](https://github.com/linagora/twake-selenium-appium/wiki/Configuration)
-- [Directory Stucture](https://github.com/linagora/twake-selenium-appium/wiki/Directory-Stucture)
 
 ## Architecture Concepts
+- [Directory Stucture](https://github.com/linagora/twake-selenium-appium/wiki/Directory-Stucture)
 - [Cucumber Gherkin](https://github.com/linagora/twake-selenium-appium/wiki/Cucumber-Gherkin)
 - [Test Case Lifecycle](https://github.com/linagora/twake-selenium-appium/wiki/Test-Case-Lifecycle)
 - [Driver Manager](https://github.com/linagora/twake-selenium-appium/wiki/Driver-Manager)
