@@ -72,5 +72,5 @@ The features folder is where you store the feature files used for writing test s
 ### Summary:
 The features folder is used to organize your Cucumber feature files, which define test scenarios in plain language (Gherkin). Each subfolder categorizes the feature files based on the platform (e.g., Android, Mobile, Web) or specific application (e.g., Tmail). These feature files are the blueprint for automated tests executed using Selenium.
 
-![image](https://github.com/user-attachments/assets/3476c849-f3a6-4c96-98fb-61f85d41c42e)
+![image](https://github.com/user-attachments/assets/ba013db3-2eb7-42b0-b441-5d48a82388f3)
 
