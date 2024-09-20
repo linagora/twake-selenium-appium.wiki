@@ -50,8 +50,27 @@ The core folder contains the foundational code that supports the entire test aut
 
 1. TagEnum.java: This class defines tags as enumerations, which be used for organizing or filtering tests based on specific tags or categories (e.g., smoke tests, regression tests).
 
-Summary:
+### Summary:
 The core folder houses the essential components that form the backbone of the test automation framework. It includes configuration readers, logging mechanisms, WebDriver management, utility classes, and verification mechanisms, making it a crucial part of the Selenium Java setup.
 
 ![image](https://github.com/user-attachments/assets/616607d8-5386-47f8-b7ab-a1297aaef833)
+
+## /src/test/java/features
+The features folder in your Selenium Java project is where you store the feature files used for writing test scenarios in Gherkin syntax (typically used with Cucumber). Here's a breakdown of the contents:
+
+### Subfolders:
+1. Demo: This folder likely contains feature files related to demo tests. Inside the Demo folder, there are specific subfolders for various platforms or functionalities:
+
+  * Android: This subfolder probably contains feature files related to Android mobile automation tests, focusing on testing Android applications or web testing on Android devices.
+  * Challenge: This might contain feature files for specific test challenges or unique scenarios, possibly used for testing edge cases or special conditions.
+  * Goggle: It looks like a typo for “Google,” and if so, this folder likely contains feature files related to testing Google services or applications.
+2. Linagora\Tmail: This folder likely pertains to the Linagora/Tmail platform. Inside it:
+
+  * Mobile: Contains feature files specific to mobile platform testing, perhaps focusing on mobile versions of Tmail or other applications related to Linagora.
+  * Web: Contains feature files related to web-based testing, focusing on testing the Tmail web application.
+
+### Summary:
+The features folder is used to organize your Cucumber feature files, which define test scenarios in plain language (Gherkin). Each subfolder categorizes the feature files based on the platform (e.g., Android, Mobile, Web) or specific application (e.g., Tmail). These feature files are the blueprint for automated tests executed using Selenium.
+
+![image](https://github.com/user-attachments/assets/3476c849-f3a6-4c96-98fb-61f85d41c42e)
 
