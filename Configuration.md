@@ -4,7 +4,7 @@
 ![image](https://github.com/user-attachments/assets/a4de5d1d-a003-4d28-9912-9b2cc0a5cfdf)
 
 ### Run demo web
-* Go to root folder of project, where `pom.xml` exist and run:
+* Go to the root folder of the project, where `pom.xml` exists, and run:
  >mvn test -P runner -Dcucumber.filter.tags="@google"
-* If nothing wrong, you will test cases start running with `BUILD SUCCESS` at the end.
+* If nothing wrong, Google test cases start running with `BUILD SUCCESS` at the end.
 ![image](https://github.com/user-attachments/assets/9b8e40af-94a5-4484-b0cf-2c4f5db994e8)
