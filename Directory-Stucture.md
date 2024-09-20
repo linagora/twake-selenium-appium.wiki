@@ -56,17 +56,17 @@ The core folder houses the essential components that form the backbone of the te
 ![image](https://github.com/user-attachments/assets/616607d8-5386-47f8-b7ab-a1297aaef833)
 
 ## /src/test/java/features
-The features folder in your Selenium Java project is where you store the feature files used for writing test scenarios in Gherkin syntax (typically used with Cucumber). Here's a breakdown of the contents:
+The features folder is where you store the feature files used for writing test scenarios in Gherkin syntax (typically used with Cucumber). Here's a breakdown of the contents:
 
 ### Subfolders:
-1. Demo: This folder likely contains feature files related to demo tests. Inside the Demo folder, there are specific subfolders for various platforms or functionalities:
+1. Demo: This folder contains feature files related to demo tests. Inside the Demo folder, there are specific subfolders for various platforms or functionalities:
 
-  * Android: This subfolder probably contains feature files related to Android mobile automation tests, focusing on testing Android applications or web testing on Android devices.
-  * Challenge: This might contain feature files for specific test challenges or unique scenarios, possibly used for testing edge cases or special conditions.
-  * Goggle: It looks like a typo for “Google,” and if so, this folder likely contains feature files related to testing Google services or applications.
-2. Linagora\Tmail: This folder likely pertains to the Linagora/Tmail platform. Inside it:
+  * Android: This subfolder contains feature files related to Android mobile automation tests, focusing on testing Android applications or web testing on Android devices.
+  * Goggle: This folder  contains feature files related to testing Google search.
 
-  * Mobile: Contains feature files specific to mobile platform testing, perhaps focusing on mobile versions of Tmail or other applications related to Linagora.
+2. Linagora\Tmail: This folder pertains to the Linagora/Tmail platform. Inside it:
+
+  * Mobile: Contains feature files specific to mobile platform testing, an mobile versions of Tmail.
   * Web: Contains feature files related to web-based testing, focusing on testing the Tmail web application.
 
 ### Summary:
