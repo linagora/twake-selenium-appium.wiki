@@ -78,7 +78,7 @@ The features folder is used to organize your Cucumber feature files, which defin
 ## src/test/java/hooks
 The hooks folder contains classes that define actions to be taken before or after the execution of certain test scenarios. These "hooks" are typically used in Cucumber to set up and tear down test environments. Here's a breakdown of the folder structure:
 
-###Subfolders:
+### Subfolders:
 1. api:
 * Hooks.java: This file contains hook methods related to API testing. These methods are likely responsible for setting up or cleaning up any resources or configurations before and after API tests. For example, it could involve preparing API requests, authenticating tokens, or cleaning up mock data after the tests run.
 
@@ -90,3 +90,30 @@ The hooks folder contains classes that define actions to be taken before or afte
 ### Summary:
 The hooks folder organizes the setup and teardown logic required for your tests. Hooks are essential for preparing the environment or cleaning up after tests, ensuring the tests run in isolation and with the necessary preconditions. The api folder contains hooks related to API testing, while the webdriverio folder handles hooks related to browser automation.
 
+## src/test/java/pages
+The pages folder follows the Page Object Model (POM) design pattern, which is commonly used to organize the structure of web and mobile UI test automation. Here's a breakdown of the folder structure:
+
+### Subfolders:
+1. demo/android: This subfolder contains page classes related to Android mobile automation for demo purposes. These classes define the structure and actions available on specific screens of an Android application.
+
+2. linagora/tmail:
+* mobile: This folder contains classes that represent mobile pages or screens within the Linagora Tmail application. These classes include elements and methods that interact with the mobile version of the Tmail app.
+* web: This subfolder contains page classes for the web version of the Linagora Tmail application. Each class represents a different web page, defining the locators and methods to interact with web elements like buttons, text fields, etc.
+
+### Files:
+1. CommonAndroid.java: This class contains common methods or locators that are shared across different Android screens. It include reusable actions like clicking buttons, filling text fields, or verifying elements that are consistent across multiple Android pages.
+
+2. CommonApi.java: This class contains methods for interacting with APIs, which could be used in tests that involve making API calls in combination with UI interactions. It contain methods for sending requests, handling responses, or setting up API configurations.
+
+3. CommonWeb.java: Similar to CommonAndroid.java, this file defines common methods and locators for interacting with web pages. It might include functions for navigation, form submissions, or element verification that are used across different web pages of the Linagora Tmail app.
+
+### Summary:
+The pages folder organizes the page classes following the Page Object Model, which enhances the reusability and maintainability of UI tests. Each subfolder categorizes pages based on the platform (e.g., Android or Web) and the application (e.g., Linagora Tmail). The common classes (CommonAndroid.java, CommonApi.java, and CommonWeb.java) hold reusable methods for interacting with various platforms, ensuring consistency and reducing code duplication across your tests.
+
+![image](https://github.com/user-attachments/assets/97d011b2-d880-46e1-9169-50041dca4ad5)
+
+
+
+## src/test/java/runners
+
+## src/test/java/steps
