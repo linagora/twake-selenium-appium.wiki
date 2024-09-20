@@ -74,3 +74,19 @@ The features folder is used to organize your Cucumber feature files, which defin
 
 ![image](https://github.com/user-attachments/assets/ba013db3-2eb7-42b0-b441-5d48a82388f3)
 
+
+## src/test/java/hooks
+The hooks folder contains classes that define actions to be taken before or after the execution of certain test scenarios. These "hooks" are typically used in Cucumber to set up and tear down test environments. Here's a breakdown of the folder structure:
+
+###Subfolders:
+1. api:
+* Hooks.java: This file contains hook methods related to API testing. These methods are likely responsible for setting up or cleaning up any resources or configurations before and after API tests. For example, it could involve preparing API requests, authenticating tokens, or cleaning up mock data after the tests run.
+
+2. webdriverio:
+* Hooks.java: This file defines hooks specific to WebDriverIO, which is used for handling browser automation. The hooks in this file might involve browser setup (e.g., opening a browser, setting up timeouts) or teardown actions (e.g., closing the browser, clearing cookies).
+* StepHooks.java: This file is used to define hooks that are specific to individual test steps. It could involve verifying certain conditions before or after each step is executed in a test scenario.
+* AbstractHook.java: This file contains abstract methods or reusable code that can be shared among the different hook classes. It serve as a base class for more specific hook implementations, providing common functionality such as logging or error handling.
+
+### Summary:
+The hooks folder organizes the setup and teardown logic required for your tests. Hooks are essential for preparing the environment or cleaning up after tests, ensuring the tests run in isolation and with the necessary preconditions. The api folder contains hooks related to API testing, while the webdriverio folder handles hooks related to browser automation.
+
