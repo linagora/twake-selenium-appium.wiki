@@ -115,5 +115,42 @@ The pages folder organizes the page classes following the Page Object Model, whi
 
 
 ## src/test/java/runners
+The runners folder contains classes responsible for executing the test cases. These classes are configured to run the Cucumber features and define how the tests will be executed, often involving integration with frameworks like TestNG or JUnit. Here's a description of each file:
+
+### Files:
+1. AbstractRunner.java: This is a base class that provides common functionality for other runner classes. It could contain shared configurations or setup/teardown logic that is inherited by specific runners, such as initializing test data or configuring Cucumber options. Abstract classes like this help avoid code duplication across different runner implementations.
+
+1. TestRunner.java: This class is the main runner for executing your test scenarios. It may be configured with @CucumberOptions to define which feature files to run, what glue code (step definitions) to use, and any additional configurations (such as tags, reports, or plugins). This runner might be linked with TestNG or JUnit to allow execution from the command line or build tools like Maven.
+
+1. TestWipRunner.java: The name "Wip" stands for "Work in Progress." This runner is used for running tests that are under development or tests that are not ready for the main execution suite. It might include configurations for running a subset of features or scenarios marked as "WIP" (Work In Progress).
+
+### Summary:
+The runners folder organizes classes that are used to trigger the execution of tests. The AbstractRunner.java serves as a base class providing shared functionality, while TestRunner.java runs the primary test scenarios, and TestWipRunner.java is for executing tests still in development or marked as work in progress. These runner classes typically use Cucumber's @CucumberOptions to define how the tests are executed and integrated into the larger framework (e.g., TestNG or JUnit).
+
+![image](https://github.com/user-attachments/assets/7a95f834-0d3c-422d-96f3-10b28353ae58)
+
 
 ## src/test/java/steps
+The steps folder in your Selenium Java project contains the step definition classes for Cucumber. These classes map the Gherkin scenarios in your feature files to executable code, defining how each step should be performed during test execution. Here's a breakdown of the folder structure:
+
+### Subfolders:
+1. demo: This folder contains step definition classes for demo-related test scenarios. These steps define actions for the demo feature files under the features/demo folder, mapping each Gherkin step to its corresponding code.
+
+2. linagora/tmail:
+* mobile: This subfolder contains step definition classes specific to mobile testing for the Linagora Tmail application. It includes actions and verifications that interact with the mobile version of the Tmail app.
+* web: This subfolder holds step definition classes for web-based testing of the Linagora Tmail application. These classes are responsible for performing actions and checks within the web version of the application.
+
+### Files:
+1. CommonAndroidSteps.java: This file contains common step definitions for Android-related scenarios. It may include steps for interacting with Android-specific elements, such as navigating through the app, clicking buttons, or verifying mobile-specific behaviors.
+
+1. CommonApiSteps.java: This class contains step definitions for API-related scenarios. It defines steps for making API calls, validating responses, or interacting with backend services during tests.
+
+1. CommonSteps.java: This class probably contains general or reusable step definitions that are applicable across different platforms or scenarios. These could be steps like logging in, navigating through common pages, or handling generic verification steps.
+
+1. CommonWebSteps.java: This file contains step definitions for interacting with web pages during the test execution. It defines steps to perform browser-based actions such as filling forms, clicking buttons, or validating page content in the web version of the application.
+
+### Summary:
+The steps folder contains Cucumber step definition classes that connect Gherkin scenarios to actual Selenium code execution. These step definitions enable tests to interact with the application, either through mobile (Android), web, or API layers, based on the test platform or application being tested (e.g., Linagora Tmail). Each class defines a series of actions and assertions, making the test automation framework flexible and organized.
+
+![image](https://github.com/user-attachments/assets/43dcbd32-94a5-49c7-b642-bdbe41f96a43)
+
