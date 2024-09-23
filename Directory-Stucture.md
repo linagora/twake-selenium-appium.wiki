@@ -22,7 +22,7 @@ The resources folder in project contains various configuration files and directo
 
 * **env-configs.properties**: This file specific to environment-related configurations. It store environment variables, such as dev, staging, or production environment details, which can be loaded dynamically during test execution.
 
-* **env-configs.properties.default**: This file is a template or default version of env-configs.properties. It might contain default environment settings, which could be copied or referenced when setting up different environments.
+* **env-configs.properties.default**: This file is a template or default version of env-configs.properties. It contain default environment settings, which could be copied or referenced when setting up different environments.
 
 The resources folder is typically used to store non-code assets such as configuration files, test data, and other resources that your test framework may need during execution.
 
