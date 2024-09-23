@@ -55,3 +55,28 @@ public WebDriver getDriver() {
     return driver;
 }
 ```
+5. Centralized Driver Management in Parallel Testing
+* When running tests in parallel (e.g., using TestNG or JUnit), the Driver Manager ensures that each thread or test gets its own WebDriver instance, preventing test interference.
+* In parallel test execution, using ThreadLocal is common to ensure that each test has its own isolated WebDriver instance.
+* Example:
+```java
+public class DriverManager {
+    private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
+
+    public static WebDriver getDriver() {
+        if (driver.get() == null) {
+            // Example with ChromeDriver
+            System.setProperty("webdriver.chrome.driver", "path/to/chromedriver");
+            driver.set(new ChromeDriver());
+        }
+        return driver.get();
+    }
+
+    public static void quitDriver() {
+        if (driver.get() != null) {
+            driver.get().quit();
+            driver.remove();
+        }
+    }
+}
+```
