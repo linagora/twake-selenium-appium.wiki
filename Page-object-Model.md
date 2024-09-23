@@ -99,3 +99,5 @@ public class LoginSteps {
 2. Step Definitions (LoginSteps.java):
 * The step definitions use the LoginPage class to interact with the login page.
 * Each step is focused on a specific action: navigating to the login page, entering credentials, clicking the login button, and verifying the result.
+
+By structuring your test this way, if any web element on the login page changes, only the locators in the LoginPage.java file need to be updated, leaving the test steps unaffected.
