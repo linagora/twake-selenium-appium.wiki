@@ -8,3 +8,7 @@
  >mvn test -P runner -Dcucumber.filter.tags="@google"
 * If nothing wrong, Google test cases start running with `BUILD SUCCESS` at the end.
 ![image](https://github.com/user-attachments/assets/9b8e40af-94a5-4484-b0cf-2c4f5db994e8)
+
+### Run demo Android
+* Open a terminal and run:
+ > appium
