@@ -172,4 +172,5 @@ public class LoginSteps {
 * Centralized control: The creation of all page objects is centralized in the PageGenerator, making the code more manageable and consistent.
 * Cleaner code: Instead of initializing page objects in multiple places, the PageGenerator handles object creation, reducing redundancy.
 * Easier maintenance: Any changes to the initialization process (such as updating constructors) can be handled in the PageGenerator, affecting all tests using it.
+
 This approach simplifies navigation between pages, makes code more organized, and ensures better test maintenance in the long run.
