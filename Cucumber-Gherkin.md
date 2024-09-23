@@ -66,6 +66,20 @@ Feature: Login functionality
     Then the user should see an error message
 ```
 
+## Use Scenario Outline for Data-Driven Testing
+When you need to test the same scenario with different sets of data, you can use Scenario Outline with Examples. This avoids duplicating similar scenarios.
+```gherkin
+Scenario Outline: Login with multiple credentials
+  Given the user is on the login page
+  When the user logs in with username "<username>" and password "<password>"
+  Then the user should be redirected to the homepage
+
+  Examples:
+    | username  | password    |
+    | testuser1 | password123 |
+    | testuser2 | password456 |
+```
+
 ## Tips for Writing Good Scenarios
 * Keep scenarios short and simple.
 * Use concrete examples to make the scenario easy to understand.
