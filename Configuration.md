@@ -15,15 +15,15 @@
 * Make sure your apppium successfully runs with drivers.: flutter-integration, uiautomator2
 ![image](https://github.com/user-attachments/assets/24e182e0-53d3-4b8e-bcf3-8edf1a30929f)
 
-* If you have only 1 device connected, appium will use that one.
-* If you have more than one, you need to set device name into env file.
+* If you have only 1 device connected, Appium will use that one.
+* If you have more than one, you need to set the device name in the env file.
 ![image](https://github.com/user-attachments/assets/eebfc4c3-16a3-4b58-8b88-8867f90dbff6)
 * To get device name, run command below:
  > adb devices
 
 ![image](https://github.com/user-attachments/assets/1a55cd92-b299-4b37-bed2-52ce7f1bff13)
 
-* Now, open new termial while `appium` server still working and run:
+* Now, open a new termial while the `appium` server is still working and run:
   >  mvn test -P runner -Dcucumber.filter.tags="@demoAndroid"
-* You will see a fews scenarios run, if any of them failures you need to talk to QA Leader
+* You will see a few scenarios run; if any of them fail, you need to talk to the QA Leader.
 ![image](https://github.com/user-attachments/assets/698334ca-bcd5-40cf-bcfe-8490a9ebeb3b)
