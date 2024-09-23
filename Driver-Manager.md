@@ -42,3 +42,16 @@ public WebDriver getDriver(String browser) {
     return driver;
 }
 ```
+4. Handling Driver Configuration and Timeouts
+* Driver Manager can also manage common WebDriver configurations, such as setting timeouts (implicit or explicit waits), window maximization, and cookies management. Example:
+```java
+public WebDriver getDriver() {
+    if (driver == null) {
+        System.setProperty("webdriver.chrome.driver", "path/to/chromedriver");
+        driver = new ChromeDriver();
+        driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
+        driver.manage().window().maximize();
+    }
+    return driver;
+}
+```
