@@ -101,4 +101,4 @@ Scenario: Unsuccessful login with invalid credentials
 * Avoid using technical details in the feature file; keep it business-focused.
 
 ## Conclusion
-Gherkin allows you to create human-readable tests that anyone on your team (including non-technical stakeholders) can understand. With the step definitions written in a p
+Gherkin allows you to create human-readable tests that anyone on your team (including non-technical stakeholders) can understand. With the step definitions written in a programming language, Cucumber bridges the gap between BDD and automated testing.
