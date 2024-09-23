@@ -1,5 +1,7 @@
 In Selenium Java with Cucumber, the Page Object Model (POM) design pattern separates the test logic from the page structure by creating classes that represent web pages. This makes your tests easier to maintain, improves code readability, and promotes reusability.
 
+(All the examples below are not from the framework; they are simple versions to help understand the concept)
+
 ## Purpose of POM :
 * Separation of concerns: Keeps page element locators and actions separate from the test logic.
 * Reusability: Pages and their methods can be reused across different test cases.
