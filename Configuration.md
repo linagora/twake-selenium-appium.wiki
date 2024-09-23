@@ -12,3 +12,5 @@
 ### Run demo Android
 * Open a terminal and run:
  > appium
+* Make sure your appium success run with driver: flutter-integration, uiautomator2
+![image](https://github.com/user-attachments/assets/24e182e0-53d3-4b8e-bcf3-8edf1a30929f)
