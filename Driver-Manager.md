@@ -30,3 +30,15 @@ public class DriverManager {
 3. Supporting Multiple Browsers
 * A well-designed Driver Manager can manage different browser types based on configurations, making the tests more flexible. For instance, based on an environment variable or configuration file, it can switch between Chrome, Firefox, Edge, etc.
 Example:
+```java
+public WebDriver getDriver(String browser) {
+    if (browser.equalsIgnoreCase("chrome")) {
+        System.setProperty("webdriver.chrome.driver", "path/to/chromedriver");
+        driver = new ChromeDriver();
+    } else if (browser.equalsIgnoreCase("firefox")) {
+        System.setProperty("webdriver.gecko.driver", "path/to/geckodriver");
+        driver = new FirefoxDriver();
+    }
+    return driver;
+}
+```
