@@ -48,3 +48,113 @@ public class LoginPage {
     }
 }
 ```
+
+2. Page Object Class (HomePage.java)
+```java
+package pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+
+public class HomePage {
+
+    WebDriver driver;
+
+    // Constructor
+    public HomePage(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    // Page elements (locators)
+    By welcomeMessage = By.id("welcome");
+
+    // Actions
+    public String getWelcomeMessage() {
+        WebElement messageElement = driver.findElement(welcomeMessage);
+        return messageElement.getText();
+    }
+}
+```
+
+3. Page Generator Class (PageGenerator.java)
+```java
+package pages;
+
+import org.openqa.selenium.WebDriver;
+
+public class PageGenerator {
+
+    WebDriver driver;
+
+    // Constructor
+    public PageGenerator(WebDriver driver) {
+        this.driver = driver;
+    }
+
+    // Method to return LoginPage object
+    public LoginPage getLoginPage() {
+        return new LoginPage(driver);
+    }
+
+    // Method to return HomePage object
+    public HomePage getHomePage() {
+        return new HomePage(driver);
+    }
+}
+```
+
+4. Step Definition Class (LoginSteps.java)
+```java
+package stepDefinitions;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import io.cucumber.java.en.*;
+import pages.PageGenerator;
+import pages.LoginPage;
+import pages.HomePage;
+
+public class LoginSteps {
+
+    WebDriver driver;
+    PageGenerator pageGenerator;
+    LoginPage loginPage;
+    HomePage homePage;
+
+    @Given("user is on login page")
+    public void user_is_on_login_page() {
+        // Initialize WebDriver
+        driver = new ChromeDriver();
+        driver.get("https://example.com/login");
+
+        // Initialize PageGenerator and get LoginPage
+        pageGenerator = new PageGenerator(driver);
+        loginPage = pageGenerator.getLoginPage();
+    }
+
+    @When("user enters {string} and {string}")
+    public void user_enters_username_and_password(String username, String password) {
+        loginPage.enterUsername(username);
+        loginPage.enterPassword(password);
+    }
+
+    @And("clicks on login button")
+    public void clicks_on_login_button() {
+        loginPage.clickLoginButton();
+    }
+
+    @Then("user is navigated to the home page")
+    public void user_is_navigated_to_the_home_page() {
+        // Initialize HomePage object using PageGenerator
+        homePage = pageGenerator.getHomePage();
+        
+        // Verify welcome message on the home page
+        String welcomeMessage = homePage.getWelcomeMessage();
+        System.out.println("Welcome message: " + welcomeMessage);
+
+        driver.quit();
+    }
+}
+```
+
