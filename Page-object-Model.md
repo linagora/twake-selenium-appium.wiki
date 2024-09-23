@@ -46,3 +46,56 @@ public class LoginPage {
     }
 }
 ```
+
+2. Step Definition Class (LoginSteps.java)
+```java
+package stepDefinitions;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import io.cucumber.java.en.*;
+import pages.LoginPage;
+
+public class LoginSteps {
+
+    WebDriver driver;
+    LoginPage loginPage;
+
+    @Given("user is on login page")
+    public void user_is_on_login_page() {
+        // Initialize WebDriver
+        driver = new ChromeDriver();
+        driver.get("https://example.com/login");
+
+        // Initialize the LoginPage object
+        loginPage = new LoginPage(driver);
+    }
+
+    @When("user enters {string} and {string}")
+    public void user_enters_username_and_password(String username, String password) {
+        loginPage.enterUsername(username);
+        loginPage.enterPassword(password);
+    }
+
+    @And("clicks on login button")
+    public void clicks_on_login_button() {
+        loginPage.clickLoginButton();
+    }
+
+    @Then("user is navigated to the home page")
+    public void user_is_navigated_to_the_home_page() {
+        // Verify navigation to home page
+        // Example assertion could be placed here
+        driver.quit();
+    }
+}
+```
+
+## Explanation:
+1. Page Class (LoginPage.java):
+* The By locators for username, password, and login button are defined as class fields.
+* This class encapsulates the actions of interacting with the login page (entering username/password, clicking login).
+
+2. Step Definitions (LoginSteps.java):
+* The step definitions use the LoginPage class to interact with the login page.
+* Each step is focused on a specific action: navigating to the login page, entering credentials, clicking the login button, and verifying the result.
