@@ -1,3 +1,5 @@
+(All the examples below are not from the framework; they are simple versions to help understand the concept)
+
 ## Introduction to Cucumber and Gherkin
 * Cucumber is a BDD framework that allows you to write tests in a human-readable format.
 * Gherkin is the language used in Cucumber to define test cases. It uses simple, structured sentences to describe features and behaviors of your system.
