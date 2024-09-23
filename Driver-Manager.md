@@ -1,1 +1,26 @@
-Driver Manager
+In Selenium Java, Driver Manager refers to a utility or class responsible for managing the lifecycle and configuration of WebDriver instances (like ChromeDriver, FirefoxDriver, etc.). The Driver Manager helps abstract away the repetitive tasks of setting up and tearing down WebDriver objects. It improves code reusability, reduces duplication, and makes it easier to manage driver configurations.
+
+## Purpose and Role of Driver Manager
+1. Simplifying WebDriver Initialization
+* Driver Manager centralizes the logic for WebDriver creation and configuration. Instead of instantiating WebDriver objects manually in every test class, you use the Driver Manager to do this consistently and efficiently. Example:
+```java
+public class DriverManager {
+    private WebDriver driver;
+
+    public WebDriver getDriver() {
+        if (driver == null) {
+            // Example with ChromeDriver
+            System.setProperty("webdriver.chrome.driver", "path/to/chromedriver");
+            driver = new ChromeDriver();
+        }
+        return driver;
+    }
+
+    public void quitDriver() {
+        if (driver != null) {
+            driver.quit();
+            driver = null;
+        }
+    }
+}
+```
