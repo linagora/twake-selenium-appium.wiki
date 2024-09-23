@@ -49,6 +49,23 @@ public class StepDefinitions {
 }
 ```
 
+## Use Background for Repeated Steps
+If multiple scenarios share the same steps at the beginning (like navigating to a login page), you can use Background to avoid repeating them in every scenario.
+```gherkin
+Feature: Login functionality
+
+  Background:
+    Given the user is on the login page
+
+  Scenario: Successful login with valid credentials
+    When the user enters a valid username and password
+    Then the user should be redirected to the homepage
+
+  Scenario: Unsuccessful login with invalid credentials
+    When the user enters an invalid username or password
+    Then the user should see an error message
+```
+
 ## Tips for Writing Good Scenarios
 * Keep scenarios short and simple.
 * Use concrete examples to make the scenario easy to understand.
