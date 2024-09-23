@@ -2,7 +2,7 @@ ADR 004: Why not choose Testcontainers for Java?
 
 Date: 16/09/2024
 
-Status: Proposed 
+Status: Approved
 
 ## Context
 We need a testing environment that isolates with another environment, and Testcontainers is the solution the dev team has chosen.
