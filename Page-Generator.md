@@ -158,3 +158,18 @@ public class LoginSteps {
 }
 ```
 
+## Explanation:
+1. Page Object Classes (LoginPage.java, HomePage.java): These represent different pages of the application, containing element locators and actions specific to those pages.
+
+2. Page Generator Class (PageGenerator.java): This class is responsible for initializing and returning the page objects like LoginPage or HomePage. The WebDriver is passed to the constructor, and the page object methods (like getLoginPage() or getHomePage()) instantiate and return the relevant page.
+
+3. Step Definition Class (LoginSteps.java):
+* Here, PageGenerator is used to obtain the page objects.
+* In the login steps, the loginPage is retrieved through the pageGenerator, and the actions like entering credentials and clicking the login button are executed.
+* After successful login, the homePage is also retrieved from pageGenerator to check the welcome message on the home page.
+
+## Benefits of Page Generator:
+* Centralized control: The creation of all page objects is centralized in the PageGenerator, making the code more manageable and consistent.
+* Cleaner code: Instead of initializing page objects in multiple places, the PageGenerator handles object creation, reducing redundancy.
+* Easier maintenance: Any changes to the initialization process (such as updating constructors) can be handled in the PageGenerator, affecting all tests using it.
+This approach simplifies navigation between pages, makes code more organized, and ensures better test maintenance in the long run.
