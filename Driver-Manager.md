@@ -24,3 +24,9 @@ public class DriverManager {
     }
 }
 ```
+2. Managing WebDriver Sessions
+* It ensures that WebDriver sessions are properly created and closed. The Driver Manager is typically responsible for closing the driver instance (quit()) after test execution to free up resources and prevent memory leaks.
+
+3. Supporting Multiple Browsers
+* A well-designed Driver Manager can manage different browser types based on configurations, making the tests more flexible. For instance, based on an environment variable or configuration file, it can switch between Chrome, Firefox, Edge, etc.
+Example:
