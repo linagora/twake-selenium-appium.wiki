@@ -79,6 +79,21 @@ Scenario Outline: Login with multiple credentials
     | testuser1 | password123 |
     | testuser2 | password456 |
 ```
+## Use Tags to Organize and Filter Tests
+You can organize your scenarios using tags. Tags allow you to run only a specific subset of scenarios, which is useful when you have many test cases or different testing environments.
+```gherkin
+@smoke
+Scenario: Successful login with valid credentials
+  Given the user is on the login page
+  When the user enters a valid username and password
+  Then the user should be redirected to the homepage
+
+@regression
+Scenario: Unsuccessful login with invalid credentials
+  Given the user is on the login page
+  When the user enters an invalid username or password
+  Then the user should see an error message
+```
 
 ## Tips for Writing Good Scenarios
 * Keep scenarios short and simple.
