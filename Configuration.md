@@ -22,3 +22,8 @@
  > adb devices
 
 ![image](https://github.com/user-attachments/assets/1a55cd92-b299-4b37-bed2-52ce7f1bff13)
+
+* Now, open new termial while `appium` server still working and run:
+  >  mvn test -P runner -Dcucumber.filter.tags="@demoAndroid"
+* You will see a fews scenarios run, if any of them failures you need to talk to QA Leader
+![image](https://github.com/user-attachments/assets/698334ca-bcd5-40cf-bcfe-8490a9ebeb3b)
