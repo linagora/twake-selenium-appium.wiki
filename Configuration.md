@@ -27,3 +27,7 @@
   >  mvn test -P runner -Dcucumber.filter.tags="@demoAndroid"
 * You will see a few scenarios run; if any of them fail, you need to talk to the QA Leader.
 ![image](https://github.com/user-attachments/assets/698334ca-bcd5-40cf-bcfe-8490a9ebeb3b)
+
+***
+If you finish all steps above, your local is ready to work with.
+Congratulation.
