@@ -28,8 +28,7 @@ Feature: Login functionality
 ```
 
 ## Steps Definition
-Each Gherkin step in a scenario (Given, When, Then) needs to be mapped to a step definition in the code.
-Example in Java:
+Each Gherkin step in a scenario (Given, When, Then) needs to be mapped to a step definition in the code. Example in Java:
 ```java
 public class StepDefinitions {
   
@@ -49,3 +48,11 @@ public class StepDefinitions {
   }
 }
 ```
+
+## Tips for Writing Good Scenarios
+* Keep scenarios short and simple.
+* Use concrete examples to make the scenario easy to understand.
+* Avoid using technical details in the feature file; keep it business-focused.
+
+## Conclusion
+Gherkin allows you to create human-readable tests that anyone on your team (including non-technical stakeholders) can understand. With the step definitions written in a p
