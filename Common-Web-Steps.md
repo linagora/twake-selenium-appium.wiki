@@ -42,6 +42,14 @@ The purpose of this step is to:
 This step is particularly useful in tests where you need to confirm that specific text is displayed on the page, and it can be applied dynamically to various tags and text values.
 
 ## I press {string} on web
+```gherkin
+When I press "Enter" on web
+```
+The purpose of this step is to:
+- Log the action: Track the key press event in the test report.
+- Simulate key press: Perform a keyboard action (like pressing Enter, Tab, or other keys) on the web page to trigger interactions like form submission or navigation.
+
+This step is particularly useful for scenarios where actions like pressing Enter or navigating with Tab are needed as part of the test flow. It allows for dynamic simulation of various key presses.
 
 ## I type {string} on web
 
