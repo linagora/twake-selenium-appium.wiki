@@ -18,5 +18,5 @@ Before you can write a scenario, make sure you finish [the Configuration](https:
 - You can get the test report in `target` folder:
 ![image](https://github.com/user-attachments/assets/15d142f7-5d71-47ac-b38e-cec8d1443feb)
 ![image](https://github.com/user-attachments/assets/64966af3-1621-4ee1-8ed3-421ed0e4eda4)
-- Don't forget to remove the wait step and the @wip tag once you're done with the scenario.
+- Don't forget to remove the wait step and the `@wip` tag once you're done with the scenario.
 
