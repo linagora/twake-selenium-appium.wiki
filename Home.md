@@ -13,4 +13,5 @@
 - [Page Generator](https://github.com/linagora/twake-selenium-appium/wiki/Page-Generator)
 - [Test Case Lifecycle](https://github.com/linagora/twake-selenium-appium/wiki/Test-Case-Lifecycle) (todo)
 
-## (to be continue)
+## Testing Env - CI/CD
+- (TBD)
