@@ -25,3 +25,8 @@
 ![image](https://github.com/user-attachments/assets/23b3f972-396c-435a-a6be-d755fe38ebd8)
 - After that, simply use the method in your step definition.
 ![image](https://github.com/user-attachments/assets/4b4589dc-76a6-403f-9f49-ee1402f88456)
+
+7. Don't be afraid to get creative and make mistakes along the way.
+![image](https://github.com/user-attachments/assets/127031b7-5fe0-47d5-93a1-e06edf00c721)
+![image](https://github.com/user-attachments/assets/4e38d01b-4650-4dea-851b-5c4ecc7a025e)
+![image](https://github.com/user-attachments/assets/7b8a6369-11e7-4a64-8bd6-e7c27b2a4ce7)
