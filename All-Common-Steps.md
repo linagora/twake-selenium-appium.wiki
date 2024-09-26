@@ -7,5 +7,3 @@ All common steps are defined in these files, so it's not recommended to create n
 ### [Common Web Steps](https://github.com/linagora/twake-selenium-appium/wiki/Common-Web-Steps)
 
 ### [Common Android Steps](https://github.com/linagora/twake-selenium-appium/wiki/Common-Android-Steps)
-
-### [Common Api Steps](https://github.com/linagora/twake-selenium-appium/wiki/Common-Api-Steps)
