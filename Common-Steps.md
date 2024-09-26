@@ -5,3 +5,10 @@ And I wait 5 seconds
 ```
 
 ## I take a screenshot
+This step is commonly used for:
+- Debugging: You may want to capture the state of the application during critical points in your test.
+- Test Reporting: Screenshots are useful for documentation purposes in automated test reports, helping testers or stakeholders review the visual state of the application during test execution.
+This method ensures that screenshots are automatically saved and included in the report whenever the step is executed.
+```gherkin
+When I take a screenshot
+```
