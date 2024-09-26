@@ -18,4 +18,5 @@ Before you can write a scenario, make sure you finish [the Configuration](https:
 ![image](https://github.com/user-attachments/assets/6720846c-371f-484d-aa1d-6e57f4fd5e05)
 - You can get the test report in `target` folder:
 ![image](https://github.com/user-attachments/assets/15d142f7-5d71-47ac-b38e-cec8d1443feb)
-![image](https://github.com/user-attachments/assets/67ec2a0b-38c8-4e7d-b65d-5b13161ebbc5)
+![image](https://github.com/user-attachments/assets/64966af3-1621-4ee1-8ed3-421ed0e4eda4)
+
