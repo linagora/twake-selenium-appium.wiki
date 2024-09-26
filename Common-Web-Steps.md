@@ -52,5 +52,14 @@ The purpose of this step is to:
 This step is particularly useful for scenarios where actions like pressing Enter or navigating with Tab are needed as part of the test flow. It allows for dynamic simulation of various key presses.
 
 ## I type {string} on web
+```gherkin
+When I type "Hello World" on web
+```
+The purpose of this step is to:
+- Log the action: Track what text is being typed in the test report.
+- Simulate typing: Perform the action of typing a specific string of text on the web page, as if a user were manually entering the text into an input field.
+
+This step is particularly useful for test scenarios that involve form filling or interacting with any text fields, allowing for flexible text input during automated tests.
+
 
 ## I type random content start with {string} on web
