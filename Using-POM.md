@@ -11,3 +11,7 @@
 
 4. Create `GoogleSearchSteps` for feature search
 ![image](https://github.com/user-attachments/assets/e5e13930-ee1a-440e-a51f-48c93adc810c)
+
+5. Define your first step
+- In `GoogleSearchSteps`, define a step as shown below.
+![image](https://github.com/user-attachments/assets/bb32693a-6435-4762-9fae-813fb1fae78a)
