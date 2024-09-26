@@ -5,7 +5,7 @@
 - [Configuration](https://github.com/linagora/twake-selenium-appium/wiki/Configuration)
 - [Write your first scenario](https://github.com/linagora/twake-selenium-appium/wiki/Write-your-first-scenario)
 
-## Architecture Concepts
+## Concepts
 - [Directory Stucture](https://github.com/linagora/twake-selenium-appium/wiki/Directory-Stucture)
 - [Cucumber Gherkin](https://github.com/linagora/twake-selenium-appium/wiki/Cucumber-Gherkin)
 - [Driver Manager](https://github.com/linagora/twake-selenium-appium/wiki/Driver-Manager)
