@@ -5,6 +5,16 @@ When I open url "https://www.example.com"
 ```
 
 ## I send text {string} to the tag {string} has {string} is {string}
+The purpose of this step is to:
+- Log the action: Provide a clear report of the action being performed.
+- Process the text: Handle any necessary transformations or configurations for the text.
+- Dynamically locate the element: Find the correct web element using a combination of the tag, attribute, and attribute value.
+- Send the text: Input the text into the located web element.
+This method is flexible for dynamic interactions with web pages where elements can be located using different attributes. It ensures that the interaction is logged and performed correctly, enhancing both the maintainability and transparency of the test.
+
+```gherkin
+And I send text "Hello World" to the tag "input" has "type" is "text"
+```
 
 ## I click on tag {string} has {string} is {string}
 
