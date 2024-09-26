@@ -9,6 +9,7 @@ Before you can write a scenario, make sure you finish [the Configuration](https:
 
 ## Using common steps
 - You can write scenarios with predefined common steps, but these are not closely aligned with business language. Therefore, it's not recommended unless you're a developer, and the scenarios won't be reviewed by a BA or PO.
-![image](https://github.com/user-attachments/assets/9b1ec54c-1983-4f41-bb0e-9e04e3c8e5ad)
-Make sure to assign tags to your feature. If you want to run the feature you're working on, add the tag @wip and use the terminal to execute it:
+![image](https://github.com/user-attachments/assets/a87e7aec-5428-430b-b720-2e0ed3363964)
+- Make sure to assign tags to your feature. If you want to run the feature you're working on, add the tag @wip and use the terminal to execute it:
   > mvn test -P wip 
+- You can add the step And I wait 7 seconds to slow it down, allowing you to observe how it works.
