@@ -10,7 +10,7 @@ This step is essential for mobile app automation testing, where the app needs to
 
 ## I close android app from app
 ```gherkin
-I close android app from app
+When I close android app from app
 ```
 The purpose of this step is to:
 - Log the action: Provide a clear log entry that the app is being closed, aiding in tracking and test transparency.
