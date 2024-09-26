@@ -12,7 +12,7 @@ Before you can write a scenario, make sure you finish [the Configuration](https:
 ![image](https://github.com/user-attachments/assets/a87e7aec-5428-430b-b720-2e0ed3363964)
 - Make sure to assign tags to your feature. If you want to run the feature you're working on, add the tag @wip and use the terminal to execute it:
   > mvn test -P wip 
-- You can add the step And I wait 7 seconds to slow it down, allowing you to observe how it works.
+- You can add the step `I wait 7 seconds` to slow it down, allowing you to observe how it works.
 - Don't forget to remove the wait step and the @wip tag once you're done with the scenario.
 - Your terminal will look like this after a successful run:
 ![image](https://github.com/user-attachments/assets/6720846c-371f-484d-aa1d-6e57f4fd5e05)
