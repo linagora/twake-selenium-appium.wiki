@@ -23,3 +23,5 @@
 6. Define search method in HomePage
 - In `HomePage`, you need to create locators for each element you want to interact with.
 ![image](https://github.com/user-attachments/assets/23b3f972-396c-435a-a6be-d755fe38ebd8)
+- After that, simply use the method in your step definition.
+![image](https://github.com/user-attachments/assets/4b4589dc-76a6-403f-9f49-ee1402f88456)
