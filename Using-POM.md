@@ -10,4 +10,4 @@
 ![image](https://github.com/user-attachments/assets/adced580-fcdd-45b4-8fa5-ff81d1bdcc59)
 
 4. Create GoogleSearchSteps for feature search
-![image](https://github.com/user-attachments/assets/f08fc018-0646-45d4-95fc-149175ea71d9)
+![image](https://github.com/user-attachments/assets/e5e13930-ee1a-440e-a51f-48c93adc810c)
