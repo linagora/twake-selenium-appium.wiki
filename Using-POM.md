@@ -15,3 +15,6 @@
 5. Define your first step
 - In `GoogleSearchSteps`, define a step as shown below.
 ![image](https://github.com/user-attachments/assets/bf4ab8fa-3d25-44ed-a3cb-17b55481e87a)
+- If done correctly, the warning for the step in the feature file will disappear.
+![image](https://github.com/user-attachments/assets/b3a9a807-cf3e-4509-9ade-9f2851682630)
+
