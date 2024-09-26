@@ -17,4 +17,5 @@
 ![image](https://github.com/user-attachments/assets/bf4ab8fa-3d25-44ed-a3cb-17b55481e87a)
 - If done correctly, the warning for the step in the feature file will disappear.
 ![image](https://github.com/user-attachments/assets/b3a9a807-cf3e-4509-9ade-9f2851682630)
-
+- Once you've defined the first step in GoogleSearchSteps, you can use Quick Fix to easily add more definitions.
+![image](https://github.com/user-attachments/assets/e1b7592e-1f23-420e-82f0-2045e1a16038)
