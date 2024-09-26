@@ -14,3 +14,8 @@ Before you can write a scenario, make sure you finish [the Configuration](https:
   > mvn test -P wip 
 - You can add the step And I wait 7 seconds to slow it down, allowing you to observe how it works.
 - Don't forget to remove the wait step and the @wip tag once you're done with the scenario.
+- Your terminal will look like this after a successful run:
+![image](https://github.com/user-attachments/assets/6720846c-371f-484d-aa1d-6e57f4fd5e05)
+- You can get the test report in `target` folder:
+![image](https://github.com/user-attachments/assets/15d142f7-5d71-47ac-b38e-cec8d1443feb)
+![image](https://github.com/user-attachments/assets/67ec2a0b-38c8-4e7d-b65d-5b13161ebbc5)
