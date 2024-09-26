@@ -61,5 +61,13 @@ The purpose of this step is to:
 
 This step is particularly useful for test scenarios that involve form filling or interacting with any text fields, allowing for flexible text input during automated tests.
 
-
 ## I type random content start with {string} on web
+```gherkin
+When I type random content start with "email-subject-" on web
+```
+The purpose of this step is to:
+- Log the action: Track the prefix of the random content being typed in the test report.
+- Generate random content: Dynamically create a string that starts with a specific prefix and ends with a random sequence of characters.
+- Simulate typing: Input the randomly generated string into a text field on the web page, mimicking a user entering text.
+
+This step is useful in automated tests where you need unique content in each test run, such as testing form inputs that require random, non-repeating text entries.
