@@ -13,7 +13,7 @@
 - [Page Generator](https://github.com/linagora/twake-selenium-appium/wiki/Page-Generator)
 
 ## Predefined Steps
-- [Common Steps](https://github.com/linagora/twake-selenium-appium/wiki/Common-Steps) (todo)
+- [Common Steps](https://github.com/linagora/twake-selenium-appium/wiki/All-Common-Steps) (todo)
 - (TMD)
 
 ## Testing Env - CI/CD
