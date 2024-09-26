@@ -4,7 +4,7 @@
 ![image](https://github.com/user-attachments/assets/722f21a3-39c7-4f64-98f9-143528551929)
 
 2. Create `HomePage` class for google project
-![image](https://github.com/user-attachments/assets/184b4b36-f541-4527-94d0-ccf69c955e14)
+![image](https://github.com/user-attachments/assets/24f74f2e-49b6-4f66-93af-68440cfd1dd1)
 
 3. Create `PageGenerator` for google project
 ![image](https://github.com/user-attachments/assets/adced580-fcdd-45b4-8fa5-ff81d1bdcc59)
@@ -14,4 +14,4 @@
 
 5. Define your first step
 - In `GoogleSearchSteps`, define a step as shown below.
-![image](https://github.com/user-attachments/assets/bb32693a-6435-4762-9fae-813fb1fae78a)
+![image](https://github.com/user-attachments/assets/bf4ab8fa-3d25-44ed-a3cb-17b55481e87a)
