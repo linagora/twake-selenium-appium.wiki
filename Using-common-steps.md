@@ -1,5 +1,3 @@
-Before you can write a scenario, make sure you finish [the Configuration](https://github.com/linagora/twake-selenium-appium/wiki/Configuration)
-
 ## Create feature files
 - Create a directory to store the feature files. 
 - You can use subdirectories to organize and group the files together.
