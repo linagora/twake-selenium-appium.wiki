@@ -36,6 +36,7 @@ The purpose of this step is to:
 - Process the text: Ensure that the text is correctly formatted or configured before the check.
 - Locate the element: Find the HTML element that matches the specified tag and contains the given text.
 - Verify visibility: Ensure that the element is visible on the page.
+
 This step is particularly useful in tests where you need to confirm that specific text is displayed on the page, and it can be applied dynamically to various tags and text values.
 
 ## I press {string} on web
