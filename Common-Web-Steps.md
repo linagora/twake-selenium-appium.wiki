@@ -11,7 +11,6 @@ The purpose of this step is to:
 - Dynamically locate the element: Find the correct web element using a combination of the tag, attribute, and attribute value.
 - Send the text: Input the text into the located web element.
 This method is flexible for dynamic interactions with web pages where elements can be located using different attributes. It ensures that the interaction is logged and performed correctly, enhancing both the maintainability and transparency of the test.
-
 ```gherkin
 And I send text "Hello World" to the tag "input" has "type" is "text"
 ```
