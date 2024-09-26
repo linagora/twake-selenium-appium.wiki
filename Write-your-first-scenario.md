@@ -13,3 +13,4 @@ Before you can write a scenario, make sure you finish [the Configuration](https:
 - Make sure to assign tags to your feature. If you want to run the feature you're working on, add the tag @wip and use the terminal to execute it:
   > mvn test -P wip 
 - You can add the step And I wait 7 seconds to slow it down, allowing you to observe how it works.
+- Don't forget to remove the wait step and the @wip tag once you're done with the scenario.
