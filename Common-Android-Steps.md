@@ -8,9 +8,9 @@ The purpose of this step is to:
 
 This step is essential for mobile app automation testing, where the app needs to be launched before further interactions can occur. By relying on environment configurations, it ensures flexibility and reusability across different environments or app versions.
 
-## I close android app from app
+## I close android app from env
 ```gherkin
-When I close android app from app
+When I close android app from env
 ```
 The purpose of this step is to:
 - Log the action: Provide a clear log entry that the app is being closed, aiding in tracking and test transparency.
