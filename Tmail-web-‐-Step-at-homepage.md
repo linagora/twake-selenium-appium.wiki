@@ -34,4 +34,13 @@ The purpose of this step is to:
 
 This step is particularly useful for validating dialogs or pop-ups in a web application to ensure they appear with the correct text before proceeding with further actions in the test.
 
-## ??
+## I see dialog confirm button has text is {string}
+```gherkin
+Then I see dialog confirm button has text is "OK"
+```
+The purpose of this step is to:
+- Log the action: Record the verification of the confirm button's text for transparency in the test report.
+- Locate the confirm button: Find the button on the dialog to ensure it exists and can be interacted with.
+- Verify the button text: Ensure that the text displayed on the confirm button matches the expected value.
+
+This step is important for validating user interface elements, particularly when confirmation dialogs are involved. It ensures that the confirm button has the correct label before any further actions (such as clicking) are performed.
