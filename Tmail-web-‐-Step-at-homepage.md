@@ -44,3 +44,14 @@ The purpose of this step is to:
 - Verify the button text: Ensure that the text displayed on the confirm button matches the expected value.
 
 This step is important for validating user interface elements, particularly when confirmation dialogs are involved. It ensures that the confirm button has the correct label before any further actions (such as clicking) are performed.
+
+## I see dialog cancel button has text is {string}
+```gherkin
+Then I see dialog cancel button has text is "Cancel"
+```
+The purpose of this step is to:
+- Log the action: Record the verification of the cancel button’s text in the test report for transparency and tracking.
+- Locate the cancel button: Find the button on the dialog to ensure it exists and can be interacted with.
+- Verify the button text: Ensure that the text displayed on the cancel button matches the expected value provided in the feature file.
+
+This step is important for validating the user interface elements of dialogs, particularly the cancel button, to ensure the dialog behaves as expected before any additional interactions or assertions are made.
